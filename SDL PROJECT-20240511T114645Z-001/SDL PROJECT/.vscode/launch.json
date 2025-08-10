@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug SDL with MSVS",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "C:/Users/Administrator/Desktop/SDL PROJECT/tankwarfare.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "compile"
+        }
+    ]
+}
